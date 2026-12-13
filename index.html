@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=360, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>С 13-м числом, Мама и Папа!</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Экран 1: Начальная открытка -->
+  <div id="intro-screen">
+    <div class="header-badge">Особенный день • 13 число</div>
+
+    <div class="card">
+      <div class="date-number">13</div>
+      <div class="subtitle">Пусть это число приносит удачу!</div>
+      <h1>Дорогие Мама и Папа!</h1>
+      <p class="message">
+        Поздравляю вас с 13-м числом! Спасибо за вашу бесконечную любовь, тепло, поддержку и заботу.
+      </p>
+    </div>
+
+    <div class="btn-wrap">
+      <button id="startBtn">Открыть сюрприз ❤️</button>
+    </div>
+  </div>
+
+  <!-- Экран 2: Финальная сцена с сердцем -->
+  <div id="heart-scene">
+    <div class="scene-top-date">С 13-м числом • С любовью</div>
+
+    <!-- Слой с летящими пожеланиями -->
+    <div id="flying-wishes"></div>
+
+    <!-- Центр: Мама — Сердце — Папа -->
+    <div class="center-stage">
+      <div class="parent-label">Мама</div>
+
+      <div class="heart-wrapper">
+        <svg class="fa-hearth" viewBox="0 0 512 512" width="86" height="86">
+          <path fill="#ff2a5f" d="M462.3 62.6C407.5 15.9 326 24.3 275.7 76.2L256 96.5l-19.7-20.3C186.1 24.3 104.5 15.9 49.7 62.6c-62.8 53.6-66.1 149.8-9.9 207.9l193.5 199.8c12.5 12.9 32.8 12.9 45.3 0l193.5-199.8c56.3-58.1 53-154.3-9.8-207.9z"/>
+        </svg>
+      </div>
+
+      <div class="parent-label">Папа</div>
+    </div>
+
+    <div class="scene-bottom-note">Вы — самое дорогое, что у меня есть ✨</div>
+  </div>
+
+  <script src="js/js.js"></script>
+</body>
+</html>
